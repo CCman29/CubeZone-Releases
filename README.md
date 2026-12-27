@@ -1,16 +1,16 @@
 # CubeZone for Windows
 
-[Download CubeZone Beta 3.0.3 for Windows x64](https://github.com/CCman29/CubeZone-Releases/releases/download/beta-3.0.3/CubeZone-Beta-3.0.3.exe)  |  [All versions and checksums](https://github.com/CCman29/CubeZone-Releases/releases)
+[Download CubeZone Beta 3.0.4 for Windows x64](https://github.com/CCman29/CubeZone-Releases/releases/download/beta-3.0.4/CubeZone-Beta-3.0.4.exe)  |  [All versions and checksums](https://github.com/CCman29/CubeZone-Releases/releases)
 
 ## First install
 
 1. Download the Windows installer from Releases. This beta has no Windows publisher certificate. Check the SHA-256 against the release notes before running Setup.
 2. Choose an optional artwork pack from your computer or keep your current library. Artwork packs are distributed separately.
-3. Launch CubeZone Beta 3.0.3 from the desktop. If your graphics driver has trouble, try the Compatibility shortcut in Start.
+3. Launch CubeZone Beta 3.0.4 from the desktop. If your graphics driver has trouble, try the Compatibility shortcut in Start.
 
 ## Playing together
 
-Finish existing events before upgrading to 3.0.3. This release changes the game engine. Use the same beta version on both computers. Choose Host or Join, share the invitation privately and keep the host online for the game. Play only with a host you trust.
+Finish existing events before upgrading to 3.0.4. This release changes the game engine. Use the same beta version on both computers. Choose Host or Join, share the invitation privately and keep the host online for the game. Play only with a host you trust.
 
 ## Getting updates
 
